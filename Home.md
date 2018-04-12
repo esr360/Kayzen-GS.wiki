@@ -9,7 +9,7 @@
 
 [Installation](#installation) | [Documentation](#documentation) | [Demos](http://kayzen.gs)
 
-### Overview
+## Overview
 
 [View Sass Documentation](http://esr360.github.io/Kayzen-GS/docs/)
 
