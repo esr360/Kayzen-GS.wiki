@@ -1,3 +1,11 @@
+* [Configuration](#configuration)
+* [Column Types](#column-types)
+* [Column Width](#column-width)
+* [Responsiveness](#responsiveness)
+* [Custom Row/Column HTML Tag](#TODO)
+* [Stack Columns](#stack-columns)
+* [Reverse Columns](#reverse-columns)
+
 ### Basic Example
 
 ```jsx
