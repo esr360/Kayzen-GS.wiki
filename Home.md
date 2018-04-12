@@ -7,7 +7,9 @@
 
 > A powerful framework for building responsive grid systems for the web
 
-[Installation](#installation) | [Documentation](#documentation) | [Demos](http://kayzen.gs)
+[Installation](https://github.com/esr360/Kayzen-GS/wiki/Installation) | 
+[Documentation](https://github.com/esr360/Kayzen-GS/wiki#documentation) | 
+[Demos](http://kayzen.gs)
 
 ## Overview
 
