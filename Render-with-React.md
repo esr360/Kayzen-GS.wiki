@@ -1,3 +1,4 @@
+* [Basic Example](#basic-example)
 * [Configuration](#configuration)
 * [Column Types](#column-types)
 * [Column Width](#column-width)
