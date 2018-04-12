@@ -1,5 +1,3 @@
-### Installation
-
 #### Plain CSS
 
 You can download the complete grid-system compiled with the [default options](#options) and simply load it on your page:
