@@ -1,4 +1,4 @@
-#### Version 2.4.0
+## Version 2.4.0
 
 Released: 1st June 2017
 
@@ -8,7 +8,7 @@ Released: 1st June 2017
 * slight change in how grid system is imported/included
 * scss files linted
 
-#### Version 2.3.0
+## Version 2.3.0
 
 Released: 23rd October 2016
 
@@ -17,7 +17,7 @@ Released: 23rd October 2016
 * adding npm support
 * removing functions directory and adding [Sass-Boost](https://github.com/esr360/Sass-Boost) submodule
 
-#### Version 2.2.0
+## Version 2.2.0
 
 Released: 2nd August 2016
 
@@ -30,7 +30,7 @@ Released: 2nd August 2016
 * allow for adaptive no-gutter columns
 * general code improvements
 
-#### Version 2.1.0
+## Version 2.1.0
 
 Released: 30th October 2015
 
@@ -39,7 +39,7 @@ Released: 30th October 2015
 * moving default grid system to own mixin
 * generation of default grid system now disabled by default
 
-#### Version 2.0.0
+## Version 2.0.0
 
 Released: 30th October 2015
 
