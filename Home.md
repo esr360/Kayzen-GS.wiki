@@ -124,7 +124,7 @@ With this CSS, you can get inline-block columns to behave exactly as desired in 
 
 The problem is only really an issue in Webkit based browsers - the [letter-spacing fix](https://github.com/yahoo/pure/issues/41#issuecomment-18747575) actually works just fine in Firefox and Internet Explorer without having to hard code any typeface. With these combined, our **row** mixin looks like this:
 
-```scss
+```sass
 @mixin kgs-row-core {
     
     // Firefox/IE collapse white-space
