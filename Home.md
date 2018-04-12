@@ -11,7 +11,7 @@
 
 ## Overview
 
-[View Sass Documentation](http://esr360.github.io/Kayzen-GS/docs/)
+[View SassDoc Documentation](http://esr360.github.io/Kayzen-GS/docs/)
 
 Some of the core features of Kayzen-GS include:
 
