@@ -126,7 +126,6 @@ The problem is only really an issue in Webkit based browsers - the [letter-spaci
 
 ```sass
 @mixin kgs-row-core {
-    
     // Firefox/IE collapse white-space
     letter-spacing: -1em;
     // Webkit collapse white-space
@@ -142,10 +141,7 @@ The problem is only really an issue in Webkit based browsers - the [letter-spaci
     @if kgs-setting('old-ie') {
         *letter-spacing: normal;
         *word-spacing: -0.43em;
-    }	
-    // Required for some third-party sliders
-    table-layout: fixed;
-    
+    }
 } // row()
 ```
 
