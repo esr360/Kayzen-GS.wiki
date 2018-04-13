@@ -7,7 +7,7 @@
 * [Stack Columns](#stack-columns)
 * [Reverse Columns](#reverse-columns)
 
-### Basic Example
+## Basic Example
 
 ```jsx
 import React from 'react';
@@ -32,7 +32,7 @@ const items = [
 ];
 
 ReactDOM.render(
-    <PortfolioItems columnWidth={4} items={items} />, document.getElementById('react')
+    <PortfolioItems columnWidth={4} items={items} />, document.getElementById('portfolioItems')
 );
 ```
 
@@ -53,4 +53,84 @@ ReactDOM.render(
         <div class="caption">Image 3 caption</div>
     </div>
 </div>
+```
+
+## Configuration
+
+Both the `<Column>` and `<Row>` components have access to the [Kayzen-GS configuration](https://github.com/esr360/Kayzen-GS/wiki/Configuration).
+
+### Default Configuration
+
+Default configuration is imported from [config.json](https://github.com/esr360/Kayzen-GS/blob/master/src/config.json)
+
+### Custom Configuration
+
+Custom configuration should be passed to the [Global](https://nodejs.org/api/globals.html#globals_global)/[Window](https://developer.mozilla.org/en-US/docs/Web/API/Window) object, where it will be read by the components:
+
+```
+global.UI.config.grid
+```
+
+> Kayzen-GS was built for [One-Nexus](https://github.com/esr360/One-Nexus/), which exposes the [`UI.config` object](https://github.com/esr360/One-Nexus/blob/master/src/ui/modules/utilities/grid/grid.js#L12)
+
+#### Example
+
+```jsx
+import React from 'react';
+import ReactDOM from 'react-dom';
+import { Row, Column } from 'kayzen-gs';
+
+global.UI.config.grid['row-namespace'] = 'gridRow';
+global.UI.config.grid['col-namespace'] = 'gridColumn';
+
+ReactDOM.render(
+    <Row>
+        <Column width={6}>Column 1</Column>
+        <Column width={6}>Column 2</Column>
+    </Row>, 
+    document.getElementById('portfolioItems')
+);
+```
+
+##### Output
+
+```html
+<div class="gridRow">
+    <div class"gridColumn-6>Column 1</div>
+    <div class"gridColumn-6>Column 1</div>
+</div>
+```
+
+## Column Types
+
+### Block Columns
+
+> [Learn more] about (https://github.com/esr360/Kayzen-GS/wiki/Block-Columns) block columns
+
+```jsx
+<Row block>...</Row>
+```
+
+### Flow Columns
+
+> [Learn more] about (https://github.com/esr360/Kayzen-GS/wiki/Flow-Columns) block columns
+
+```jsx
+<Row flow>...</Row>
+```
+
+### Magic Columns
+
+> [Learn more] about (https://github.com/esr360/Kayzen-GS/wiki/Magic-Columns) block columns
+
+```jsx
+<Row magic>...</Row>
+```
+
+### No-Gutter Columns
+
+> [Learn more] about (https://github.com/esr360/Kayzen-GS/wiki/No-Gutter-Columns) block columns
+
+```jsx
+<Row no-gutter>...</Row>
 ```
