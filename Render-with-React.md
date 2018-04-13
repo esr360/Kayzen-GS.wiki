@@ -105,7 +105,7 @@ ReactDOM.render(
 
 ### Block Columns
 
-> [Learn more] about (https://github.com/esr360/Kayzen-GS/wiki/Block-Columns) block columns
+> [Learn more](https://github.com/esr360/Kayzen-GS/wiki/Block-Columns) about block columns
 
 ```jsx
 <Row block>...</Row>
@@ -113,7 +113,7 @@ ReactDOM.render(
 
 ### Flow Columns
 
-> [Learn more] about (https://github.com/esr360/Kayzen-GS/wiki/Flow-Columns) block columns
+> [Learn more](https://github.com/esr360/Kayzen-GS/wiki/Flow-Columns) about block columns
 
 ```jsx
 <Row flow>...</Row>
@@ -121,7 +121,7 @@ ReactDOM.render(
 
 ### Magic Columns
 
-> [Learn more] about (https://github.com/esr360/Kayzen-GS/wiki/Magic-Columns) block columns
+> [Learn more](https://github.com/esr360/Kayzen-GS/wiki/Magic-Columns) about block columns
 
 ```jsx
 <Row magic>...</Row>
@@ -129,8 +129,130 @@ ReactDOM.render(
 
 ### No-Gutter Columns
 
-> [Learn more] about (https://github.com/esr360/Kayzen-GS/wiki/No-Gutter-Columns) block columns
+> [Learn more](https://github.com/esr360/Kayzen-GS/wiki/No-Gutter-Columns) about block columns
 
 ```jsx
 <Row no-gutter>...</Row>
+```
+
+## Column Width
+
+Column width can either be handled by the `<Row>` component. or the `<Column>` component.
+
+### Handle Column-Width by Row
+
+> Use this method if all columns will have the same width
+
+```jsx
+<Row column-width={4}>
+    <Column>Column 1</Column>
+    <Column>Column 2</Column>
+    <Column>Column 3</Column>
+</Row>
+```
+
+##### Output
+
+```html
+<div class="row">
+    <div class="span-4">Column 1</div>
+    <div class="span-4">Column 2</div>
+    <div class="span-4">Column 3</div>
+</div>
+```
+
+#### Adaptive Columns
+
+> [Learn more](https://github.com/esr360/Kayzen-GS/wiki/Block-Columns) about adaptive columns
+
+```jsx
+<Row column-width={{
+    'default': 3,
+    'break-1': 'full', 
+    'break-2': 'half', 
+    'break-3': 'third'
+}}>
+    <Column>Column 1</Column>
+    <Column>Column 2</Column>
+    <Column>Column 3</Column>
+    <Column>Column 4</Column>
+</Row>
+```
+
+##### Output
+
+```html
+<div class="row row-flow">
+    <div class="span-3 break-1-full break-2-half break-3-third">Column 1</div>
+    <div class="span-3 break-1-full break-2-half break-3-third">Column 2</div>
+    <div class="span-3 break-1-full break-2-half break-3-third">Column 3</div>
+    <div class="span-3 break-1-full break-2-half break-3-third">Column 4</div>
+</div>
+```
+
+### Handle Column-Width by Column
+
+```jsx
+<Row>
+    <Column width={3}>Column 1</Column>
+    <Column width={6}>Column 2</Column>
+    <Column width={3}>Column 3</Column>
+</Row>
+```
+
+##### Output
+
+```html
+<div class="row">
+    <div class="span-3">Column 1</div>
+    <div class="span-6">Column 2</div>
+    <div class="span-3">Column 3</div>
+</div>
+```
+
+#### Adaptive Columns
+
+> [Learn more](https://github.com/esr360/Kayzen-GS/wiki/Block-Columns) about adaptive columns
+
+```jsx
+<Row>
+    <Column width={{
+        default: 3,
+        'break-1': 'full', 
+        'break-2': 'half',
+        'break-3': 'third'
+    }}>Column</Column>
+
+    <Column width={{
+        default: 3,
+        'break-1': 'full', 
+        'break-2': 'half',
+        'break-3': 'third'
+    }}>Column</Column>
+
+    <Column width={{
+        default: 3,
+        'break-1': 'full', 
+        'break-2': 'half',
+        'break-3': 'third'
+    }}>Column</Column>
+
+    <Column width={{
+        default: 3,
+        'break-1': 'full', 
+        'break-2': 'half',
+        'break-3': 'third'
+    }}>Column</Column>
+</Row>
+```
+
+##### Output
+
+```html
+<div class="row row-flow">
+    <div class="span-3 break-1-full break-2-half break-3-third">Column</div>
+    <div class="span-3 break-1-full break-2-half break-3-third">Column</div>
+    <div class="span-3 break-1-full break-2-half break-3-third">Column</div>
+    <div class="span-3 break-1-full break-2-half break-3-third">Column</div>
+</div>
 ```
