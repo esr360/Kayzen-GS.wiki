@@ -290,6 +290,7 @@ By default rows and columns will render as HTML `<div>`'s. To set a custom tag, 
 <Row stack='break-2'>
     ...
 </Row>
+```
 
 #### Disable Column Stacking
 
