@@ -256,3 +256,52 @@ Column width can either be handled by the `<Row>` component. or the `<Column>` c
     <div class="span-3 break-1-full break-2-half break-3-third">Column</div>
 </div>
 ```
+
+## Responsiveness
+
+* See the [Stack Columns](#stack-columns) section
+* See the Adaptive Column sections [[Row](#TODO), [Column](#TODO)]
+
+## Custom Row/Column HTML Tag
+
+By default rows and columns will render as HTML `<div>`'s. To set a custom tag, use the `tag` prop:
+
+```jsx
+<Row tag='section'>
+    <Column tag='article' width={4}>...</Column>
+    ...
+</Row>
+```
+
+##### Output
+
+```html
+<section class="row">
+    <article class="span-4">...</article>
+</section>
+```
+
+## Stack Columns
+
+> [Learn more](https://github.com/esr360/Kayzen-GS/wiki/Block-Columns) about stacking columns
+
+```jsx
+<Row stack='break-2'>
+    ...
+</Row>
+
+#### Disable Column Stacking
+
+```jsx
+<Row stack={false}>
+    ...
+</Row>
+
+## Reverse Columns
+
+> [Learn more](https://github.com/esr360/Kayzen-GS/wiki/Block-Columns) about reversing column order
+
+```jsx
+<Row reverse>
+    ...
+</Row>
