@@ -15,7 +15,7 @@ Or you can import the Kayzen-GS library into your project and create the grid sy
 ##### Via NPM
 
 ```
-npm install Kayzen-GS --save
+npm install kayzen-gs --save
 ```
 
 ```css
@@ -32,7 +32,7 @@ npm install Kayzen-GS --save
 
 #### Including in your project
 
-Once loaded, create the grid-system by including the `kayzen-gs` mixin, where you can pass any custom [options](#options):
+Once loaded, create the grid-system by including the `kayzen-gs` mixin, where you can pass any custom [configuration](https://github.com/esr360/Kayzen-GS/wiki/Configuration):
 
 ```scss
 // Using default options
