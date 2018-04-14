@@ -298,6 +298,7 @@ By default rows and columns will render as HTML `<div>`'s. To set a custom tag, 
 <Row stack={false}>
     ...
 </Row>
+```
 
 ## Reverse Columns
 
@@ -307,3 +308,4 @@ By default rows and columns will render as HTML `<div>`'s. To set a custom tag, 
 <Row reverse>
     ...
 </Row>
+```
