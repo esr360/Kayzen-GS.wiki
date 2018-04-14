@@ -1,3 +1,11 @@
+## Version 2.5.0
+
+Released: 14th April 2018
+
+* Render Rows and Columns with React
+* Updating build tools from Grunt to NPM Scripts
+* Deprecating Bower Support
+
 ## Version 2.4.0
 
 Released: 1st June 2017
