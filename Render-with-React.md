@@ -96,8 +96,8 @@ ReactDOM.render(
 
 ```html
 <div class="gridRow">
-    <div class"gridColumn-6>Column 1</div>
-    <div class"gridColumn-6>Column 1</div>
+    <div class"gridColumn-6">Column 1</div>
+    <div class"gridColumn-6">Column 1</div>
 </div>
 ```
 
