@@ -41,7 +41,7 @@ $kayzenGS: (
     )
 );
 ```
-You can pass custom options when including the `kayzen-gs` mixin:
+You can pass custom configuration when including the `kayzen-gs` mixin:
 
 ```scss
 @import '../node_modules/Kayzen-GS/dist/kayzen-gs';
