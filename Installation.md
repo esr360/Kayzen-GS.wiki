@@ -62,6 +62,8 @@ If you want to create the grid system automatically (with default options) when 
 
 #### React
 
+> Ensure you have installed kayzen-gs as an npm package: `npm install kayzen-gs --save`
+
 If you are using React, import the `<Row>` and `<Column>` components:
 
 ```js
