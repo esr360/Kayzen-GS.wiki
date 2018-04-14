@@ -57,7 +57,7 @@ Once loaded, create the grid-system by including the `kayzen-gs` mixin, where yo
 If you want to create the grid system automatically (with default options) when you import the `_kayzen-gs.scss` file, instead import the `_include-kayzen-gs.scss` file:
 
 ```css
-@import '../Kayzen-GS/dist/include-kayzen-gs';
+@import '../kayzen-gs/dist/include-kayzen-gs';
 ```
 
 #### React
