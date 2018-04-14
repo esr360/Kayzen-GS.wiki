@@ -17,19 +17,19 @@
 
 Some of the core features of Kayzen-GS include:
 
-* _New in 2.5_ - [render rows and columns with React](#TODO)
-* [Specify any number of columns](#TODO)
+* _New in 2.5_ - [render rows and columns with React](https://github.com/esr360/Kayzen-GS/wiki/Render-with-React)
+* [Specify any number of columns](https://github.com/esr360/Kayzen-GS/wiki/Configuration#options)
 * Infinitely nestable rows
-* [Easily set vertical/horizontal align](#TODO)
-* [Create semantic rows and columns](#TODO)
-* [Uses inline-block columns](#TODO)
-* [Specify global column/row selector names](#TODO)
-* [Specify gutter width](#TODO)
-* [Multiple column types](#TODO)
-* [Reverse column order](#TODO)
-* [Collapse columns at different breakpoints](#TODO)
-* [Adaptive column widths](#TODO)
-* [Push/pull columns](#TODO)
+* [Easily set vertical/horizontal align](https://github.com/esr360/Kayzen-GS/wiki/Column-Aligning)
+* [Create semantic rows and columns](https://github.com/esr360/Kayzen-GS/wiki/Semantic-Grid-System)
+* [Uses inline-block columns](#why-use-inline-block-columns)
+* [Specify global column/row selector names](https://github.com/esr360/Kayzen-GS/wiki/Configuration#options)
+* [Specify gutter width](https://github.com/esr360/Kayzen-GS/wiki/Configuration#options)
+* [Multiple column types](#documentation)
+* [Reverse column order](https://github.com/esr360/Kayzen-GS/wiki/Reverse-Column-Order)
+* [Collapse columns at different breakpoints](https://github.com/esr360/Kayzen-GS/wiki/Responsiveness)
+* [Adaptive column widths](https://github.com/esr360/Kayzen-GS/wiki/Adaptive-Columns)
+* [Push/pull columns](https://github.com/esr360/Kayzen-GS/wiki/Push-Pull-Columns)
 * Works in all browsers
 
 #### Why use inline-block columns?
@@ -43,30 +43,38 @@ By default, using **inline-block** for columns causes a [natural whitespace](htt
 ## Documentation
 
 * [Default Kayzen Grid system](#default-kayzen-grid-system)
-  * [Responsiveness](#responsiveness)
-  * [Flow Columns](#flow-columns)
-  * [Adaptive Columns](#adaptive-columns)
-  * [Magic Columns](#magic-columns)
-  * [Block Columns](#block-columns)
-  * [No Gutter Columns](#no-gutter-columns)
-  * [Reverse Column Order](#reverse-column-order)
-  * [Push/Pull Columns](#pushpull-columns)
-* [Custom Configuration](#custom-configuration)
-  * [Options](#options)
-  * [Settings](#settings)
-  * [Breakpoints](#breakpoints)
-  * [Fractions](#fractions)
-* [Semantic Grid System](#semantic-grid-system)
-  * [Creating a Semantic Row](#creating-a-semantic-row)
-  * [Creating a Semantic Column](#creating-a-semantic-column)
-* [Column Aligning](#column-aligning)
+  * [Responsiveness](https://github.com/esr360/Kayzen-GS/wiki/Responsiveness)
+  * [Flow Columns](https://github.com/esr360/Kayzen-GS/wiki/Flow-Columns)
+  * [Adaptive Columns](https://github.com/esr360/Kayzen-GS/wiki/Adaptive-Columns)
+  * [Magic Columns](https://github.com/esr360/Kayzen-GS/wiki/Magic-Columns)
+  * [Block Columns](https://github.com/esr360/Kayzen-GS/wiki/Block-Columns)
+  * [No Gutter Columns](https://github.com/esr360/Kayzen-GS/wiki/No-Gutter-Columns)
+  * [Reverse Column Order](https://github.com/esr360/Kayzen-GS/wiki/Reverse-Column-Order)
+  * [Push/Pull Columns](https://github.com/esr360/Kayzen-GS/wiki/Push-Pull-Columns)
+* [Configuration](https://github.com/esr360/Kayzen-GS/wiki/Configuration)
+  * [Options](https://github.com/esr360/Kayzen-GS/wiki/Configuration#options)
+  * [Settings](https://github.com/esr360/Kayzen-GS/wiki/Configuration#settings)
+  * [Breakpoints](https://github.com/esr360/Kayzen-GS/wiki/Configuration#breakpoints)
+  * [Fractions](https://github.com/esr360/Kayzen-GS/wiki/Configuration#fractions)
+* [Semantic Grid System](https://github.com/esr360/Kayzen-GS/wiki/Semantic-Grid-System)
+  * [Creating a Semantic Row](https://github.com/esr360/Kayzen-GS/wiki/Semantic-Grid-System#creating-a-semantic-row)
+  * [Creating a Semantic Column](https://github.com/esr360/Kayzen-GS/wiki/Semantic-Grid-System#creating-a-semantic-column)
+* [Column Aligning](https://github.com/esr360/Kayzen-GS/wiki/Column-Aligning)
 * [Solving the Whitespace Issue](#solving-the-whitespace-issue)
 
 ### Default Kayzen Grid System
 
-> The below examples are based off the default values in the `_config.scss` file.
+> The below examples are based off the [default configuration values](https://github.com/esr360/Kayzen-GS/wiki/Configuration).
 
-To create a basic **row** for your columns to live in, add the `row` class to your element.
+##### React
+
+```jsx
+<Row>
+    ...
+</Row>
+```
+
+##### HTML
 
 ```html                
 <div class="row">
@@ -74,17 +82,27 @@ To create a basic **row** for your columns to live in, add the `row` class to yo
 </div>
 ```
 
-> Change the class name *row* to whatever you want in the [Configuration](#options).
+> Change the class name `row` to whatever you want in the [Configuration](https://github.com/esr360/Kayzen-GS/wiki/Configuration#options).
 
-To create a **column** with no specified width, add the `span` class to your element.
+Create a **Column** with no specified width:
+
+##### React
+
+```jsx
+<Column>Column</Column>
+```
+
+##### HTML
 
 ```html                
 <div class="span">Column</div>
 ```
 
-> Change the class name *span* to whatever you want in the [Configuration](#options).
+> Change the class name `span` to whatever you want in the [Configuration](https://github.com/esr360/Kayzen-GS/wiki/Configuration#options).
 
 By default, Kayzen-GS comes with reusable classes which can be used to create your column widths. The most basic example of a row of Kayzen columns using the default settings would look something like this:
+
+HTML
 
 ```html
 <div class="row">                    
@@ -92,6 +110,16 @@ By default, Kayzen-GS comes with reusable classes which can be used to create yo
     <div class="span-4">span-4</div>
     <div class="span-4">span-4</div>
 </div>
+```
+
+##### React
+
+```jsx
+<Row>
+    <Column width={4}>span-4</Column>
+    <Column width={4}>span-4</Column>
+    <Column width={4}>span-4</Column>
+</Row>
 ```
 
 [View Demo](http://esr360.github.io/Kayzen-GS/#basic-example)
@@ -107,7 +135,7 @@ Based off the default number of columns (**12**), the above code would produce 3
 
 Likewise, the above code would produce 2 columns; one with a width of 3/12's (or 1/4) and one with a width of 9/12's (or 3/4).
 
-Using these normal columns, the total span of the columns in a given row may not exceed the number of columns the framework has (12 by default) - for such usage, see [Flow Columns](#flow-columns).
+Using these normal columns, the total span of the columns in a given row may not exceed the number of columns the framework has (12 by default) - for such usage, see [Flow Columns](https://github.com/esr360/Kayzen-GS/wiki/Flow-Columns).
 
 ### Solving the Whitespace Issue
 
@@ -133,12 +161,14 @@ The problem is only really an issue in Webkit based browsers - the [letter-spaci
     // Webkit collapse white-space
     display: table;
     width: 100%;
+
     // Opera collapse white-space
     @at-root {
         .opera-only :-o-prefocus, & {
             word-spacing: -0.43em;
         }
     }
+
     // IE < 8 collapse white-space
     @if kgs-setting('old-ie') {
         *letter-spacing: normal;
@@ -151,11 +181,15 @@ This mixin allows you to create column rows using the `inline-block` CSS propert
 
 ## Help, Support & Contributing
 
-For all issues, bugs, suggestions and feature requests, please use the [issues page](https://github.com/esr360/Kayzen-GS/issues). Any and all contributions are welcomed!
+For all issues, bugs, suggestions and feature requests, please use the [issues page](https://github.com/esr360/Kayzen-GS/issues).
 
 Follow [@esr360](https://twitter.com/ESR360) on Twitter!
 
 ## Changelog
+
+#### Version 2.5.0
+
+#TODO
 
 #### Version 2.4.0
 
