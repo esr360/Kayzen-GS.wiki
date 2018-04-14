@@ -1,12 +1,6 @@
-Kayzen-GS is built in **Sass**/SCSS, so to make the most it you will need a way to pre-process your CSS from `.scss` files.
+## Scss
 
-The configuration is found in the following file:
-
-```
-src/_config.scss
-```
-
-All config for Kayzen-GS is contained within a single variable; `$kayzenGS`, as a Sass map. This variable has a `!default` flag meaning it can be overwritten if you want to store the configuration elsewhere in your project. Just re-define the variable wherever you want (before including Kayzen-GS) and ensure it has all the required values.
+All configuration for Kayzen-GS is contained within a single variable; `$kayzenGS`, as a Sass map. This variable has a `!default` flag meaning it can be overwritten if you want to store the configuration elsewhere in your project. Just re-define the variable wherever you want (before including Kayzen-GS) and ensure it has all the required values.
 
 ```scss
 $kayzenGS: (
@@ -46,6 +40,8 @@ $kayzenGS: (
         'sixth'             : (1, 6)
     )
 ) !default;
+
+@include kayzen-gs($kayzenGS);
 ```
 
 #### Options
@@ -189,3 +185,7 @@ This is where you can define the names for any fractions you wish to use in your
     'sixth'   : (1, 6)
 );
 ```
+
+## React
+
+See the [React Configuration](https://github.com/esr360/Kayzen-GS/wiki/Render-with-React#configuration) section
