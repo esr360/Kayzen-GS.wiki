@@ -1,6 +1,6 @@
 > Responsiveness can be disabled [(?)](https://github.com/esr360/Kayzen-GS/wiki/Configuration#responsive)
 
-Kayzen-GS columns are responsive out the box - the following breakpoint values have been defined to customize your layout - these values are completely flexible and customizable (see [Custom Configuration](#breakpoints)):
+Kayzen-GS columns are responsive out the box - the following breakpoint values have been defined to customize your layout - these values are completely flexible and customizable (see [Configuration](https://github.com/esr360/Kayzen-GS/wiki/Configuration) section):
 
 * break-0: 0px,
 * break-1: 460px,
