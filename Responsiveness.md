@@ -23,6 +23,8 @@ Sometimes you may want different columns to stack at different widths. To overri
 
 Using the `stack-break-2` class, the above columns will now stack on top of each other when the screen size is **less** than **720px** (break-2).
 
+To change the width of a single column manually at specific breakpoints, see [Adaptive Columns](https://github.com/esr360/Kayzen-GS/wiki/Adaptive-Columns).
+
 ### Disable Column Stacking
 
 To cause the columns to not stack at all, you can use either the `stack-break-0` helper class on your **row**:
@@ -32,5 +34,3 @@ To cause the columns to not stack at all, you can use either the `stack-break-0`
     ...
 </div>
 ```
-
-To change the width of a single column manually at specific breakpoints, see [Adaptive Columns](https://github.com/esr360/Kayzen-GS/wiki/Adaptive-Columns).
