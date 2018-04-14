@@ -19,7 +19,7 @@ npm install kayzen-gs --save
 ```
 
 ```css
-@import '../node_modules/Kayzen-GS/dist/kayzen-gs';
+@import '../node_modules/kayzen-gs/dist/kayzen-gs';
 ```
 
 ##### Download
