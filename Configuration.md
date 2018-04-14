@@ -1,7 +1,5 @@
 ### Scss
 
-All configuration for Kayzen-GS is contained within a single variable: `$kayzenGS`, as a Sass map. This variable has a `!default` flag meaning it can be overwritten if you want to store the configuration elsewhere in your project. Just re-define the variable wherever you want (before including Kayzen-GS) and ensure it has all the required values.
-
 ```scss
 $kayzenGS: (
     'options' : (
@@ -40,8 +38,6 @@ $kayzenGS: (
         'sixth'             : (1, 6)
     )
 );
-
-@include kayzen-gs();
 ```
 
 #### Options
