@@ -278,6 +278,7 @@ By default rows and columns will render as HTML `<div>`'s. To set a custom tag, 
 ```html
 <section class="row">
     <article class="span-4">...</article>
+    ...
 </section>
 ```
 
