@@ -10,7 +10,7 @@ You can download the complete grid-system compiled with the [default configurati
 
 > Kayzen-GS requires **Sass 3.3+**
 
-Or you can import the Kayzen-GS library into your project and create the grid system yourself (with any custom options you may require):
+Import the Kayzen-GS library into your project and create the grid system yourself (with any custom options you may require):
 
 ##### Via NPM
 
