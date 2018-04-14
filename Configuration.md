@@ -41,7 +41,7 @@ $kayzenGS: (
     )
 );
 
-@include kayzen-gs($kayzenGS);
+@include kayzen-gs();
 ```
 
 #### Options
