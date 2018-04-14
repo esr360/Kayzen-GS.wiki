@@ -39,7 +39,7 @@ $kayzenGS: (
         'quarter'           : (1, 4),
         'sixth'             : (1, 6)
     )
-) !default;
+);
 
 @include kayzen-gs($kayzenGS);
 ```
