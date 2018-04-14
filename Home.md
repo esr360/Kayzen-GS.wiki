@@ -189,6 +189,10 @@ Follow [@esr360](https://twitter.com/ESR360) on Twitter!
 
 #### Version 2.5.0
 
+Released: 14th April 2018
+
+###### Release Notes
+
 * Render Rows and Columns with React
 * Updating build tools from Grunt to NPM Scripts
 * Deprecating Bower Support
