@@ -2,6 +2,8 @@
 
 Released: 14th April 2018
 
+###### Release Notes
+
 * Render Rows and Columns with React
 * Updating build tools from Grunt to NPM Scripts
 * Deprecating Bower Support
