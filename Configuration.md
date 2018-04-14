@@ -1,5 +1,7 @@
 ### Scss
 
+Configuration is stored under the `kayzenGS` variable:
+
 ```scss
 $kayzenGS: (
     'options' : (
@@ -38,6 +40,23 @@ $kayzenGS: (
         'sixth'             : (1, 6)
     )
 );
+```
+You can pass custom options when including the `kayzen-gs` mixin:
+
+```scss
+@import '../node_modules/Kayzen-GS/dist/kayzen-gs';
+
+@include kayzen-gs((
+    'options' : (
+        'columns'       : 16,
+        'col-namespace' : 'col'
+    ),
+    'settings' : (
+        'old-ie'        : true,
+        'pull-columns'  : false,
+        'push-columns'  : false
+    )
+));
 ```
 
 #### Options
