@@ -1,10 +1,10 @@
 #### Plain CSS
 
-You can download the complete grid-system compiled with the [default options](#options) and simply load it on your page:
+You can download the complete grid-system compiled with the [default configuration](https://github.com/esr360/Kayzen-GS/wiki/Configuration) and simply load it on your page:
 
-> [Download kayzen-gs.css (19kb)](dist/kayzen-gs.css)
+> [Download kayzen-gs.css (18kb)](https://github.com/esr360/Kayzen-GS/blob/master/dist/kayzen-gs.css)
 
-> [Download kayzen-gs.min.css (15kb)](dist/kayzen-gs.min.css)
+> [Download kayzen-gs.min.css (15kb)](https://github.com/esr360/Kayzen-GS/blob/master/dist/kayzen-gs.min.css)
 
 #### Using Sass
 
@@ -22,45 +22,15 @@ npm install Kayzen-GS --save
 @import '../node_modules/Kayzen-GS/dist/kayzen-gs';
 ```
 
-##### Via Bower
-
-```
-bower install Kayzen-GS --save
-```
-
-```css
-@import '../bower_components/Kayzen-GS/dist/kayzen-gs';
-```
-
-##### As Git Submodule
-
-```
-git submodule add https://github.com/esr360/Kayzen-GS.git vendor
-```
-
-```css
-@import '../vendor/Kayzen-GS/dist/kayzen-gs';
-```
-
-##### Via Git Clone
-
-```
-git clone https://github.com/esr360/Kayzen-GS.git
-```
-
-```css
-@import '../Kayzen-GS/dist/kayzen-gs';
-```
-
 ##### Download
 
-> [Download _kayzen-gs.scss](dist/_kayzen-gs.scss)
+> [Download _kayzen-gs.scss](https://github.com/esr360/Kayzen-GS/blob/master/dist/_kayzen-gs.scss)
 
 ```css
 @import 'PATH/TO/kayzen-gs';
 ```
 
----
+#### Including in your project
 
 Once loaded, create the grid-system by including the `kayzen-gs` mixin, where you can pass any custom [options](#options):
 
@@ -88,4 +58,12 @@ If you want to create the grid system automatically (with default options) when 
 
 ```css
 @import '../Kayzen-GS/dist/include-kayzen-gs';
+```
+
+#### React
+
+If you are using React, import the `<Row>` and `<Column>` components:
+
+```js
+import { Row, Column } from 'kayzen-gs';
 ```
