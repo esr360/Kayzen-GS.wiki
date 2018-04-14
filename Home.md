@@ -196,6 +196,7 @@ Released: 14th April 2018
 * Render Rows and Columns with React
 * Updating build tools from Grunt to NPM Scripts
 * Deprecating Bower Support
+* Renaming NPM package from `Kayzen-GS` to `kayzen-gs`
 
 #### Version 2.4.0
 
