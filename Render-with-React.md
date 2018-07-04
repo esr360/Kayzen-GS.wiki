@@ -32,7 +32,8 @@ const items = [
 ];
 
 ReactDOM.render(
-    <PortfolioItems columnWidth={4} items={items} />, document.getElementById('portfolioItems')
+    <PortfolioItems columnWidth={4} items={items} />, 
+    document.getElementById('portfolioItems')
 );
 ```
 
