@@ -114,7 +114,7 @@ ReactDOM.render(
 
 ### Flow Columns
 
-> [Learn more](https://github.com/esr360/Kayzen-GS/wiki/Flow-Columns) about block columns
+> [Learn more](https://github.com/esr360/Kayzen-GS/wiki/Flow-Columns) about flow columns
 
 ```jsx
 <Row flow>...</Row>
@@ -122,7 +122,7 @@ ReactDOM.render(
 
 ### Magic Columns
 
-> [Learn more](https://github.com/esr360/Kayzen-GS/wiki/Magic-Columns) about block columns
+> [Learn more](https://github.com/esr360/Kayzen-GS/wiki/Magic-Columns) about magic columns
 
 ```jsx
 <Row magic>...</Row>
@@ -130,7 +130,7 @@ ReactDOM.render(
 
 ### No-Gutter Columns
 
-> [Learn more](https://github.com/esr360/Kayzen-GS/wiki/No-Gutter-Columns) about block columns
+> [Learn more](https://github.com/esr360/Kayzen-GS/wiki/No-Gutter-Columns) about no-gutter columns
 
 ```jsx
 <Row no-gutter>...</Row>
